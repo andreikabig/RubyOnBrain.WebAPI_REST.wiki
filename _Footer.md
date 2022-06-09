@@ -1,0 +1,1 @@
+The project was created in order to study the ASP.NET Core framework, it is planned to finalize it and use in a future online programming school.
