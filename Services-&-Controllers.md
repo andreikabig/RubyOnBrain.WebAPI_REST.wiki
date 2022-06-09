@@ -14,4 +14,4 @@ As well as the following controllers for interacting with the web service:
 * RecsystemController;
 * TopicsController;
 * UserController;
-* UsersController
+* UsersController.
