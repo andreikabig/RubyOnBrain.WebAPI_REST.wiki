@@ -1,4 +1,4 @@
-The REST API was designed and the possible requests to be processed were described. Table 1 shows the general structure that provides the necessary queries to interact with the services.
+The REST API was designed and the possible requests to be processed were described. Table shows the general structure that provides the necessary queries to interact with the services.
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
